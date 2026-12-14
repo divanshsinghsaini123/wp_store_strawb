@@ -1,0 +1,20 @@
+2026-12-09T07:38:26+00:00 DEBUG #7615.WC - [New Request] POST / @ 07:38:26.216
+2026-12-09T07:38:26+00:00 ERROR #7615.WC - SDK v6 client token runtime error: Cannot request a PayPal client token without a client ID and secret.
+2026-12-09T07:39:13+00:00 DEBUG #4348.WC - [New Request] POST / @ 07:39:12.750
+2026-12-09T07:39:13+00:00 ERROR #4348.WC - SDK v6 client token runtime error: Cannot request a PayPal client token without a client ID and secret.
+2026-12-09T07:39:21+00:00 DEBUG #5308.WC - [New Request] POST / @ 07:39:21.236
+2026-12-09T07:39:21+00:00 ERROR #5308.WC - SDK v6 client token runtime error: Cannot request a PayPal client token without a client ID and secret.
+2026-12-09T08:12:17+00:00 DEBUG #5911.WC - [New Request] POST / @ 08:12:16.221
+2026-12-09T08:12:17+00:00 ERROR #5911.WC - SDK v6 client token runtime error: Cannot request a PayPal client token without a client ID and secret.
+2026-12-09T08:23:54+00:00 DEBUG #6444.WC - [New Request] POST / @ 08:23:53.971
+2026-12-09T08:23:54+00:00 ERROR #6444.WC - SDK v6 client token runtime error: Cannot request a PayPal client token without a client ID and secret.
+2026-12-09T08:45:35+00:00 DEBUG #5001.WC - [New Request] POST / @ 08:45:34.916
+2026-12-09T08:45:35+00:00 ERROR #5001.WC - SDK v6 client token runtime error: Cannot request a PayPal client token without a client ID and secret.
+2026-12-09T08:45:42+00:00 DEBUG #7419.WC - [New Request] POST / @ 08:45:41.631
+2026-12-09T08:45:42+00:00 ERROR #7419.WC - SDK v6 client token runtime error: Cannot request a PayPal client token without a client ID and secret.
+2026-12-09T12:24:12+00:00 DEBUG #8987.WC - [New Request] POST / @ 12:24:10.169
+2026-12-09T12:24:12+00:00 ERROR #8987.WC - SDK v6 client token runtime error: Cannot request a PayPal client token without a client ID and secret.
+2026-12-09T19:42:11+00:00 DEBUG #6717.WC - [New Request] POST / @ 19:42:10.385
+2026-12-09T19:42:11+00:00 ERROR #6717.WC - SDK v6 client token runtime error: Cannot request a PayPal client token without a client ID and secret.
+2026-12-09T19:58:04+00:00 DEBUG #2271.WC - [New Request] POST / @ 19:58:02.748
+2026-12-09T19:58:04+00:00 ERROR #2271.WC - SDK v6 client token runtime error: Cannot request a PayPal client token without a client ID and secret.

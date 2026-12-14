@@ -1,0 +1,2 @@
+2026-12-07T04:29:35+00:00 WARNING Email "new_order" for order #388 failed to send: Could not instantiate mail function. CONTEXT: {"email_type":"new_order","status":"failed","recipient":"divansh.core@gmail.com","order":388}
+2026-12-07T04:29:35+00:00 NOTICE Email "customer_processing_order" for order #388 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":388}

@@ -1,0 +1,1 @@
+2026-12-13T11:20:00+00:00 INFO Email "cancelled_order" for order #8530983649747 sent CONTEXT: {"email_type":"cancelled_order","status":"sent","recipient":"divansh.core@gmail.com","order":8530983649747}

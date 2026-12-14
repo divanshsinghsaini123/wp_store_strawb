@@ -1,0 +1,250 @@
+2026-12-13T00:03:40+00:00 INFO Running webhook cron.
+2026-12-13T00:03:40+00:00 INFO Webhook cron execution completed.
+2026-12-13T00:04:35+00:00 INFO Running webhook cron.
+2026-12-13T00:04:35+00:00 INFO Webhook cron execution completed.
+2026-12-13T04:09:49+00:00 INFO Running webhook cron.
+2026-12-13T04:09:49+00:00 INFO Webhook cron execution completed.
+2026-12-13T08:19:11+00:00 INFO Running webhook cron.
+2026-12-13T08:19:11+00:00 INFO Webhook cron execution completed.
+2026-12-13T08:19:26+00:00 INFO Running webhook cron.
+2026-12-13T08:19:26+00:00 INFO Webhook cron execution completed.
+2026-12-13T08:24:26+00:00 INFO Running webhook cron.
+2026-12-13T08:24:26+00:00 INFO Webhook cron execution completed.
+2026-12-13T08:29:43+00:00 INFO Running webhook cron.
+2026-12-13T08:29:43+00:00 INFO Webhook cron execution completed.
+2026-12-13T08:34:24+00:00 INFO Running webhook cron.
+2026-12-13T08:34:24+00:00 INFO Webhook cron execution completed.
+2026-12-13T08:39:23+00:00 INFO Running webhook cron.
+2026-12-13T08:39:23+00:00 INFO Webhook cron execution completed.
+2026-12-13T08:45:26+00:00 INFO Running webhook cron.
+2026-12-13T08:45:26+00:00 INFO Webhook cron execution completed.
+2026-12-13T08:49:28+00:00 INFO Running webhook cron.
+2026-12-13T08:49:28+00:00 INFO Webhook cron execution completed.
+2026-12-13T08:55:31+00:00 INFO Running webhook cron.
+2026-12-13T08:55:31+00:00 INFO Webhook cron execution completed.
+2026-12-13T08:59:33+00:00 INFO Running webhook cron.
+2026-12-13T08:59:33+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:05:36+00:00 INFO Running webhook cron.
+2026-12-13T09:05:36+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:09:38+00:00 INFO Running webhook cron.
+2026-12-13T09:09:38+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:15:41+00:00 INFO Running webhook cron.
+2026-12-13T09:15:41+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:19:45+00:00 INFO Running webhook cron.
+2026-12-13T09:19:45+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:25:47+00:00 INFO Running webhook cron.
+2026-12-13T09:25:47+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:29:49+00:00 INFO Running webhook cron.
+2026-12-13T09:29:49+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:36:16+00:00 INFO Running webhook cron.
+2026-12-13T09:36:16+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:40:18+00:00 INFO Running webhook cron.
+2026-12-13T09:40:18+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:44:43+00:00 INFO Running webhook cron.
+2026-12-13T09:44:43+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:49:46+00:00 INFO Running webhook cron.
+2026-12-13T09:49:46+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:54:24+00:00 INFO Running webhook cron.
+2026-12-13T09:54:24+00:00 INFO Webhook cron execution completed.
+2026-12-13T09:56:44+00:00 INFO Called process_payment with params order_id 8530983649747
+2026-12-13T09:56:44+00:00 INFO Set transient with key razorpay_wc_order_id params order_id 8530983649747
+2026-12-13T09:56:45+00:00 INFO getRazorpayPaymentParams 8530983649747
+2026-12-13T09:56:45+00:00 INFO createOrGetRazorpayOrderId 8530983649747 and is1ccCheckout is set to no
+2026-12-13T09:56:45+00:00 INFO Called createOrGetRazorpayOrderId with params orderId 8530983649747 and is_magic_checkout_order is set to no
+2026-12-13T09:56:45+00:00 INFO razorpayOrderId  | sessionKey razorpay_order_id8530983649747
+2026-12-13T09:56:45+00:00 INFO Called createRazorpayOrderId with params orderId 8530983649747 and sessionKey razorpay_order_id8530983649747
+2026-12-13T09:56:45+00:00 INFO Called getOrderCreationData with params orderId 8530983649747
+2026-12-13T09:56:45+00:00 INFO Called getOrderCreationData with params orderId 8530983649747 and is1ccOrder is set to no
+2026-12-13T09:56:45+00:00 INFO For order 8530983649747
+2026-12-13T09:56:45+00:00 INFO {"receipt":"8530983649747","amount":439500,"currency":"INR","payment_capture":1,"app_offer":0,"notes":{"woocommerce_order_id":"8530983649747","woocommerce_order_number":"8530983649747"}}
+2026-12-13T09:56:46+00:00 INFO Updating razorpay webhook
+2026-12-13T09:56:47+00:00 INFO Meta data saved for Order ID 8530983649747 with key razorpay_order_id8530983649747 and value order_UBUOzQHSZswf1k.
+2026-12-13T09:56:47+00:00 INFO For order session key razorpay_order_id8530983649747
+2026-12-13T09:57:40+00:00 INFO getRazorpayPaymentParams 8530983649747
+2026-12-13T09:57:40+00:00 INFO createOrGetRazorpayOrderId 8530983649747 and is1ccCheckout is set to no
+2026-12-13T09:57:40+00:00 INFO Called createOrGetRazorpayOrderId with params orderId 8530983649747 and is_magic_checkout_order is set to no
+2026-12-13T09:57:40+00:00 INFO razorpayOrderId order_UBUOzQHSZswf1k | sessionKey razorpay_order_id8530983649747
+2026-12-13T09:57:40+00:00 INFO Called verifyOrderAmount with params orderId 8530983649747 and rzporderId order_UBUOzQHSZswf1k
+2026-12-13T09:57:40+00:00 INFO Called getOrderCreationData with params orderId 8530983649747
+2026-12-13T09:57:40+00:00 INFO Called getOrderCreationData with params orderId 8530983649747 and is1ccOrder is set to no
+2026-12-13T09:58:05+00:00 INFO getRazorpayPaymentParams 8530983649747
+2026-12-13T09:58:05+00:00 INFO createOrGetRazorpayOrderId 8530983649747 and is1ccCheckout is set to no
+2026-12-13T09:58:05+00:00 INFO Called createOrGetRazorpayOrderId with params orderId 8530983649747 and is_magic_checkout_order is set to no
+2026-12-13T09:58:05+00:00 INFO razorpayOrderId order_UBUOzQHSZswf1k | sessionKey razorpay_order_id8530983649747
+2026-12-13T09:58:05+00:00 INFO Called verifyOrderAmount with params orderId 8530983649747 and rzporderId order_UBUOzQHSZswf1k
+2026-12-13T09:58:05+00:00 INFO Called getOrderCreationData with params orderId 8530983649747
+2026-12-13T09:58:05+00:00 INFO Called getOrderCreationData with params orderId 8530983649747 and is1ccOrder is set to no
+2026-12-13T09:59:21+00:00 INFO Running webhook cron.
+2026-12-13T09:59:21+00:00 INFO Webhook cron execution completed.
+2026-12-13T10:04:20+00:00 INFO Running webhook cron.
+2026-12-13T10:04:20+00:00 INFO Webhook cron execution completed.
+2026-12-13T10:09:21+00:00 INFO Running webhook cron.
+2026-12-13T10:09:21+00:00 INFO Webhook cron execution completed.
+2026-12-13T10:15:43+00:00 INFO Running webhook cron.
+2026-12-13T10:15:43+00:00 INFO Webhook cron execution completed.
+2026-12-13T10:19:46+00:00 INFO Running webhook cron.
+2026-12-13T10:19:46+00:00 INFO Webhook cron execution completed.
+2026-12-13T10:25:48+00:00 INFO Running webhook cron.
+2026-12-13T10:25:48+00:00 INFO Webhook cron execution completed.
+2026-12-13T10:29:50+00:00 INFO Running webhook cron.
+2026-12-13T10:29:50+00:00 INFO Webhook cron execution completed.
+2026-12-13T10:35:53+00:00 INFO Running webhook cron.
+2026-12-13T10:35:53+00:00 INFO Webhook cron execution completed.
+2026-12-13T10:39:55+00:00 INFO Running webhook cron.
+2026-12-13T10:39:55+00:00 INFO Webhook cron execution completed.
+2026-12-13T10:44:54+00:00 INFO Running webhook cron.
+2026-12-13T10:44:54+00:00 INFO Webhook cron execution completed.
+2026-12-13T10:49:56+00:00 INFO Running webhook cron.
+2026-12-13T10:49:56+00:00 INFO Webhook cron execution completed.
+2026-12-13T10:54:24+00:00 INFO Running webhook cron.
+2026-12-13T10:54:24+00:00 INFO Webhook cron execution completed.
+2026-12-13T11:12:11+00:00 INFO Running webhook cron.
+2026-12-13T11:12:12+00:00 INFO Webhook cron execution completed.
+2026-12-13T11:14:25+00:00 INFO Running webhook cron.
+2026-12-13T11:14:25+00:00 INFO Webhook cron execution completed.
+2026-12-13T11:19:26+00:00 INFO Running webhook cron.
+2026-12-13T11:19:26+00:00 INFO Webhook cron execution completed.
+2026-12-13T11:26:18+00:00 INFO Running webhook cron.
+2026-12-13T11:26:18+00:00 INFO Webhook cron execution completed.
+2026-12-13T11:29:32+00:00 INFO Running webhook cron.
+2026-12-13T11:29:32+00:00 INFO Webhook cron execution completed.
+2026-12-13T11:34:21+00:00 INFO Running webhook cron.
+2026-12-13T11:34:21+00:00 INFO Webhook cron execution completed.
+2026-12-13T11:39:29+00:00 INFO Running webhook cron.
+2026-12-13T11:39:29+00:00 INFO Webhook cron execution completed.
+2026-12-13T11:44:28+00:00 INFO Running webhook cron.
+2026-12-13T11:44:28+00:00 INFO Webhook cron execution completed.
+2026-12-13T11:49:33+00:00 INFO Running webhook cron.
+2026-12-13T11:49:33+00:00 INFO Webhook cron execution completed.
+2026-12-13T11:55:22+00:00 INFO Running webhook cron.
+2026-12-13T11:55:22+00:00 INFO Webhook cron execution completed.
+2026-12-13T11:59:34+00:00 INFO Running webhook cron.
+2026-12-13T11:59:34+00:00 INFO Webhook cron execution completed.
+2026-12-13T12:04:20+00:00 INFO Running webhook cron.
+2026-12-13T12:04:20+00:00 INFO Webhook cron execution completed.
+2026-12-13T12:09:28+00:00 INFO Running webhook cron.
+2026-12-13T12:09:28+00:00 INFO Webhook cron execution completed.
+2026-12-13T12:14:22+00:00 INFO Running webhook cron.
+2026-12-13T12:14:22+00:00 INFO Webhook cron execution completed.
+2026-12-13T12:19:22+00:00 INFO Running webhook cron.
+2026-12-13T12:19:22+00:00 INFO Webhook cron execution completed.
+2026-12-13T12:24:22+00:00 INFO Running webhook cron.
+2026-12-13T12:24:22+00:00 INFO Webhook cron execution completed.
+2026-12-13T12:29:30+00:00 INFO Running webhook cron.
+2026-12-13T12:29:30+00:00 INFO Webhook cron execution completed.
+2026-12-13T12:34:34+00:00 INFO Running webhook cron.
+2026-12-13T12:34:34+00:00 INFO Webhook cron execution completed.
+2026-12-13T12:39:22+00:00 INFO Running webhook cron.
+2026-12-13T12:39:22+00:00 INFO Webhook cron execution completed.
+2026-12-13T12:44:32+00:00 INFO Running webhook cron.
+2026-12-13T12:44:32+00:00 INFO Webhook cron execution completed.
+2026-12-13T17:40:50+00:00 INFO Running webhook cron.
+2026-12-13T17:40:50+00:00 INFO Webhook cron execution completed.
+2026-12-13T19:10:24+00:00 INFO Running webhook cron.
+2026-12-13T19:10:25+00:00 INFO Webhook cron execution completed.
+2026-12-13T19:10:29+00:00 INFO runOneCCAddressSync: [daily] budget=259.5min (until 05:00 IST)
+2026-12-13T19:10:29+00:00 INFO makeAPICall: url: woocommerce/config is success
+2026-12-13T19:10:29+00:00 INFO sync: confirmed_order_id=8465500340311, maxSeconds=15571
+2026-12-13T19:10:29+00:00 INFO makeJSONAPICall: url: woocommerce/ingest is success
+2026-12-13T19:10:29+00:00 INFO sync: config_received event sent at order_id=8465500340311
+2026-12-13T19:10:29+00:00 INFO sync: upper_order_id=8530983649747, confirmed_order_id=8465500340311
+2026-12-13T19:10:30+00:00 INFO getNextBatch: confirmed_order_id=8465500340311, orders=21
+2026-12-13T19:15:15+00:00 INFO Running webhook cron.
+2026-12-13T19:15:15+00:00 INFO Webhook cron execution completed.
+2026-12-13T19:19:21+00:00 INFO Running webhook cron.
+2026-12-13T19:19:21+00:00 INFO Webhook cron execution completed.
+2026-12-13T19:25:20+00:00 INFO Running webhook cron.
+2026-12-13T19:25:20+00:00 INFO Webhook cron execution completed.
+2026-12-13T19:29:22+00:00 INFO Running webhook cron.
+2026-12-13T19:29:22+00:00 INFO Webhook cron execution completed.
+2026-12-13T19:39:54+00:00 INFO Running webhook cron.
+2026-12-13T19:39:54+00:00 INFO Webhook cron execution completed.
+2026-12-13T19:45:38+00:00 INFO Running webhook cron.
+2026-12-13T19:45:38+00:00 INFO Webhook cron execution completed.
+2026-12-13T19:49:40+00:00 INFO Running webhook cron.
+2026-12-13T19:49:40+00:00 INFO Webhook cron execution completed.
+2026-12-13T19:55:43+00:00 INFO Running webhook cron.
+2026-12-13T19:55:43+00:00 INFO Webhook cron execution completed.
+2026-12-13T19:59:45+00:00 INFO Running webhook cron.
+2026-12-13T19:59:45+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:05:48+00:00 INFO Running webhook cron.
+2026-12-13T20:05:48+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:09:50+00:00 INFO Running webhook cron.
+2026-12-13T20:09:50+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:15:53+00:00 INFO Running webhook cron.
+2026-12-13T20:15:53+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:19:55+00:00 INFO Running webhook cron.
+2026-12-13T20:19:55+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:24:23+00:00 INFO Running webhook cron.
+2026-12-13T20:24:23+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:29:21+00:00 INFO Running webhook cron.
+2026-12-13T20:29:21+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:34:52+00:00 INFO Running webhook cron.
+2026-12-13T20:34:52+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:39:29+00:00 INFO Running webhook cron.
+2026-12-13T20:39:29+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:44:29+00:00 INFO Running webhook cron.
+2026-12-13T20:44:29+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:49:36+00:00 INFO Running webhook cron.
+2026-12-13T20:49:36+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:54:27+00:00 INFO Running webhook cron.
+2026-12-13T20:54:27+00:00 INFO Webhook cron execution completed.
+2026-12-13T20:59:27+00:00 INFO Running webhook cron.
+2026-12-13T20:59:27+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:04:33+00:00 INFO Running webhook cron.
+2026-12-13T21:04:33+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:09:33+00:00 INFO Running webhook cron.
+2026-12-13T21:09:33+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:14:21+00:00 INFO Running webhook cron.
+2026-12-13T21:14:21+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:19:32+00:00 INFO Running webhook cron.
+2026-12-13T21:19:32+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:24:31+00:00 INFO Running webhook cron.
+2026-12-13T21:24:31+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:29:23+00:00 INFO Running webhook cron.
+2026-12-13T21:29:23+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:34:22+00:00 INFO Running webhook cron.
+2026-12-13T21:34:22+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:39:20+00:00 INFO Running webhook cron.
+2026-12-13T21:39:20+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:44:34+00:00 INFO Running webhook cron.
+2026-12-13T21:44:34+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:49:20+00:00 INFO Running webhook cron.
+2026-12-13T21:49:20+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:54:27+00:00 INFO Running webhook cron.
+2026-12-13T21:54:27+00:00 INFO Webhook cron execution completed.
+2026-12-13T21:59:22+00:00 INFO Running webhook cron.
+2026-12-13T21:59:22+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:04:25+00:00 INFO Running webhook cron.
+2026-12-13T22:04:25+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:09:23+00:00 INFO Running webhook cron.
+2026-12-13T22:09:23+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:14:29+00:00 INFO Running webhook cron.
+2026-12-13T22:14:29+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:19:31+00:00 INFO Running webhook cron.
+2026-12-13T22:19:31+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:24:51+00:00 INFO Running webhook cron.
+2026-12-13T22:24:51+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:29:29+00:00 INFO Running webhook cron.
+2026-12-13T22:29:29+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:30:30+00:00 INFO createOneCCAddressSyncCron: attempting to schedule daily cron
+2026-12-13T22:30:30+00:00 INFO createOneCCAddressSyncCron: already scheduled, skipping
+2026-12-13T22:30:46+00:00 INFO createOneCCAddressSyncCron: attempting to schedule daily cron
+2026-12-13T22:30:46+00:00 INFO createOneCCAddressSyncCron: already scheduled, skipping
+2026-12-13T22:30:46+00:00 INFO create one_cc_plugin_sync_cron successful
+2026-12-13T22:34:44+00:00 INFO Running webhook cron.
+2026-12-13T22:34:44+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:39:23+00:00 INFO Running webhook cron.
+2026-12-13T22:39:23+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:44:32+00:00 INFO Running webhook cron.
+2026-12-13T22:44:32+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:49:23+00:00 INFO Running webhook cron.
+2026-12-13T22:49:23+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:54:21+00:00 INFO Running webhook cron.
+2026-12-13T22:54:21+00:00 INFO Webhook cron execution completed.
+2026-12-13T22:59:29+00:00 INFO Running webhook cron.
+2026-12-13T22:59:29+00:00 INFO Webhook cron execution completed.
+2026-12-13T23:04:27+00:00 INFO Running webhook cron.
+2026-12-13T23:04:27+00:00 INFO Webhook cron execution completed.
+2026-12-13T23:09:20+00:00 INFO Running webhook cron.
+2026-12-13T23:09:20+00:00 INFO Webhook cron execution completed.

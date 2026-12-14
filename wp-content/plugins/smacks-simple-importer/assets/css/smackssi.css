@@ -1,0 +1,2771 @@
+/* Smacks! Simple Importer - admin styles */
+
+.simpleimport-app {
+    max-width: 1200px;
+    margin: 20px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.simpleimport-app h1 {
+    font-size: 24px;
+    margin: 0 0 8px;
+    color: #1a1a1a;
+}
+
+.simpleimport-app .tagline {
+    color: #6b7785;
+    margin-bottom: 24px;
+}
+
+.simpleimport-card {
+    background: white;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    padding: 24px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.simpleimport-card h2 {
+    font-size: 16px;
+    margin: 0 0 16px;
+    padding: 0;
+    color: #1a3a52;
+}
+
+.simpleimport-upload-zone {
+    border: 2px dashed #c5d4e0;
+    border-radius: 8px;
+    padding: 48px 24px;
+    text-align: center;
+    background: #f7faff;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+}
+
+.simpleimport-upload-zone:hover {
+    border-color: #2271b1;
+    background: #eff6fc;
+}
+
+.simpleimport-upload-zone.dragging {
+    border-color: #2271b1;
+    background: #e7f1fa;
+}
+
+.simpleimport-upload-zone p {
+    margin: 8px 0;
+    color: #1a3a52;
+}
+
+.simpleimport-mapping-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.simpleimport-mapping-table th,
+.simpleimport-mapping-table td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid #f0f0f1;
+    font-size: 13px;
+    vertical-align: top;
+}
+
+.simpleimport-mapping-table th {
+    background: #f7faff;
+    font-weight: 600;
+    color: #1a3a52;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.simpleimport-mapping-table tr:last-child td {
+    border-bottom: none;
+}
+
+.simpleimport-mapping-table select {
+    width: 100%;
+    max-width: 280px;
+}
+
+.simpleimport-sample-preview {
+    background: #f7faff;
+    border: 1px solid #e4e8ed;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin-top: 12px;
+    font-size: 12px;
+}
+
+.simpleimport-sample-preview strong {
+    color: #2d5f7a;
+}
+
+.simpleimport-progress {
+    background: #f0f0f1;
+    border-radius: 12px;
+    height: 24px;
+    overflow: hidden;
+    margin: 12px 0;
+    position: relative;
+}
+
+.simpleimport-progress-bar {
+    background: linear-gradient(90deg, #0a6e8c, #128ab0);
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+.simpleimport-progress-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: white;
+    font-weight: 600;
+    mix-blend-mode: difference;
+}
+
+.simpleimport-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 16px 0;
+}
+
+.simpleimport-stat {
+    background: #f7faff;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.simpleimport-stat .stat-value {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a3a52;
+}
+
+.simpleimport-stat .stat-label {
+    font-size: 11px;
+    color: #6b7785;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-top: 4px;
+}
+
+.simpleimport-error {
+    background: #fef2f2;
+    border-left: 4px solid #d14343;
+    padding: 12px 16px;
+    margin: 12px 0;
+    border-radius: 4px;
+    color: #a82e2e;
+}
+
+.simpleimport-success {
+    background: #ecfdf5;
+    border-left: 4px solid #10b981;
+    padding: 12px 16px;
+    margin: 12px 0;
+    border-radius: 4px;
+    color: #065f46;
+}
+
+/* === TABS === */
+.simpleimport-tabs {
+    display: flex;
+    gap: 4px;
+    border-bottom: 1px solid #dcdcde;
+    margin-bottom: 16px;
+}
+
+.simpleimport-tab {
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #6b7785;
+    font-weight: 500;
+    transition: color 0.15s, border-color 0.15s;
+}
+
+.simpleimport-tab:hover {
+    color: #1a3a52;
+}
+
+.simpleimport-tab.active {
+    color: #2271b1;
+    border-bottom-color: #2271b1;
+}
+
+/* === CONTENT TYPE PICKER === */
+.simpleimport-type-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.simpleimport-type-card {
+    border: 2px solid #dcdcde;
+    background: white;
+    border-radius: 8px;
+    padding: 20px 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s, transform 0.15s;
+}
+
+.simpleimport-type-card:hover {
+    border-color: #128ab0;
+    background: #f7faff;
+    transform: translateY(-2px);
+}
+
+.simpleimport-type-card.selected {
+    border-color: #2271b1;
+    background: #eff6fc;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+.simpleimport-type-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+    line-height: 1;
+}
+
+.simpleimport-type-label {
+    font-weight: 600;
+    color: #1a3a52;
+    margin-bottom: 4px;
+}
+
+.simpleimport-type-desc {
+    font-size: 12px;
+    color: #6b7785;
+}
+
+/* === TEMPLATES === */
+.simpleimport-templates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.simpleimport-template-card {
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 20px;
+    background: #fafbfd;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.simpleimport-template-card:hover {
+    border-color: #c5d4e0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.simpleimport-template-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.simpleimport-template-card-icon {
+    font-size: 28px;
+    line-height: 1;
+}
+
+.simpleimport-template-card-title {
+    margin: 0;
+    font-size: 16px;
+    color: #1a3a52;
+    font-weight: 600;
+}
+
+.simpleimport-template-desc {
+    color: #6b7785;
+    font-size: 13px;
+    margin: 0 0 16px;
+    flex: 1;
+    line-height: 1.5;
+}
+
+.simpleimport-template-formats {
+    padding-top: 12px;
+    border-top: 1px solid #e4e8ed;
+}
+
+.simpleimport-template-formats-label {
+    display: block;
+    font-size: 11px;
+    color: #6b7785;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.simpleimport-template-format-buttons {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.simpleimport-format-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-decoration: none !important;
+    border: 1px solid transparent;
+    transition: transform 0.1s, box-shadow 0.15s, filter 0.15s;
+    cursor: pointer;
+}
+
+.simpleimport-format-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    filter: brightness(0.97);
+}
+
+.simpleimport-format-button-icon {
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+/* Per-format colors */
+.simpleimport-format-button[data-format="csv"]  { background: #ddeefd; color: #1e3a5f; border-color: #b4d2f0; }
+.simpleimport-format-button[data-format="xlsx"] { background: #d9f3e1; color: #14532d; border-color: #a7d8b4; }
+.simpleimport-format-button[data-format="json"] { background: #fde8d7; color: #7c2d12; border-color: #f4c2a0; }
+.simpleimport-format-button[data-format="xml"]  { background: #e9dff4; color: #4c1d95; border-color: #cbb0e0; }
+
+.simpleimport-format-button:focus {
+    outline: 2px solid #2271b1;
+    outline-offset: 2px;
+}
+
+/* === MODAL DIALOG === */
+.simpleimport-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100000;
+    padding: 20px;
+}
+
+.simpleimport-modal {
+    background: white;
+    border-radius: 8px;
+    padding: 24px;
+    max-width: 480px;
+    width: 100%;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.simpleimport-modal h3 {
+    margin: 0 0 12px;
+    font-size: 18px;
+    color: #1a3a52;
+}
+
+.simpleimport-modal p {
+    margin: 0 0 12px;
+    color: #4a5560;
+    line-height: 1.5;
+}
+
+.simpleimport-modal-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+/* Format badge per template */
+.simpleimport-template-format {
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+.simpleimport-template-format[data-format="csv"]  { background: #ddeefd; color: #1e3a5f; }
+.simpleimport-template-format[data-format="xlsx"] { background: #d9f3e1; color: #14532d; }
+.simpleimport-template-format[data-format="json"] { background: #fde8d7; color: #7c2d12; }
+.simpleimport-template-format[data-format="xml"]  { background: #e9dff4; color: #4c1d95; }
+
+/* Ensure cards have consistent height so buttons align */
+.simpleimport-template-card {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================================================
+   FIELD MAPPER - rich drag-and-drop UI
+   ============================================================ */
+
+.simpleimport-mapping-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.simpleimport-mapping-summary {
+    color: #6b7785;
+    font-size: 13px;
+}
+
+.simpleimport-section-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #6b7785;
+    margin-bottom: 8px;
+}
+
+/* === COLUMN STRIP === */
+.simpleimport-columns-strip {
+    background: #f7faff;
+    border: 1px solid #e4e8ed;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+}
+
+.simpleimport-columns-strip-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.simpleimport-columns-strip-header .simpleimport-section-label {
+    margin: 0;
+}
+
+.simpleimport-columns-hint {
+    font-size: 12px;
+    color: #6b7785;
+}
+
+.simpleimport-columns-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.simpleimport-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    background: white;
+    border: 1px solid #c5d4e0;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #1a3a52;
+    cursor: grab;
+    user-select: none;
+    transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.12s ease;
+}
+
+.simpleimport-chip:hover {
+    border-color: #128ab0;
+    box-shadow: 0 2px 6px rgba(18, 138, 176, 0.15);
+    transform: translateY(-1px);
+}
+
+.simpleimport-chip:active,
+.simpleimport-chip.is-dragging {
+    cursor: grabbing;
+    opacity: 0.5;
+    transform: scale(0.95);
+}
+
+.simpleimport-chip.is-used {
+    background: #ecfdf5;
+    border-color: #a7d8b4;
+    color: #065f46;
+    opacity: 0.7;
+}
+
+.simpleimport-chip.is-used:hover {
+    opacity: 1;
+}
+
+.simpleimport-chip-check {
+    color: #10b981;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 1;
+}
+
+.simpleimport-chip-name {
+    line-height: 1;
+}
+
+/* === FIELDS LIST === */
+.simpleimport-fields-section {
+    margin-top: 8px;
+}
+
+.simpleimport-fields-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.simpleimport-field-row {
+    display: grid;
+    grid-template-columns: 200px 1fr 140px auto;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    background: white;
+    border: 1px solid #e4e8ed;
+    border-radius: 6px;
+    transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+}
+
+.simpleimport-field-row.is-mapped {
+    border-color: #c5d4e0;
+    background: #fafbfd;
+}
+
+.simpleimport-field-row.is-missing {
+    border-color: #fca5a5;
+    background: #fff8f8;
+}
+
+.simpleimport-field-row.is-drag-over {
+    border-color: #128ab0;
+    background: #f0f7fb;
+    box-shadow: 0 0 0 2px rgba(18, 138, 176, 0.2);
+}
+
+.simpleimport-field-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #1a3a52;
+    font-weight: 500;
+}
+
+.simpleimport-field-required {
+    background: #fef2f2;
+    color: #a82e2e;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.simpleimport-field-control {
+    min-width: 0; /* required for grid + flex children to shrink */
+    width: 100%;
+}
+
+.simpleimport-field-control .components-base-control__field {
+    margin-bottom: 0 !important;
+}
+
+/* Preview cell - compact indicator with hover-tooltip for full value */
+.simpleimport-field-preview {
+    position: relative;
+    font-size: 12px;
+    color: #6b7785;
+    cursor: default;
+    min-width: 0; /* allow grid cell to shrink */
+}
+
+.simpleimport-field-preview-value {
+    display: inline-block;
+    max-width: 100%;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    background: #f0f4f8;
+    padding: 2px 8px;
+    border-radius: 4px;
+    color: #1a3a52;
+    font-size: 11px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+/* Hover tooltip showing full rendered value */
+.simpleimport-field-preview-tooltip {
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + 8px);
+    z-index: 9999;
+    max-width: 360px;
+    min-width: 200px;
+    width: max-content;
+    padding: 8px 12px;
+    background: #1a3a52;
+    color: white;
+    border-radius: 6px;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 11px;
+    line-height: 1.5;
+    white-space: normal;
+    word-break: break-word;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(4px);
+    transition: opacity 0.12s, transform 0.12s, visibility 0s linear 0.12s;
+}
+.simpleimport-field-preview-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    right: 16px;
+    border: 6px solid transparent;
+    border-top-color: #1a3a52;
+}
+.simpleimport-field-preview:hover .simpleimport-field-preview-tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    transition: opacity 0.12s, transform 0.12s, visibility 0s;
+}
+.simpleimport-field-preview-tooltip-label {
+    display: block;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    opacity: 0.65;
+    margin-bottom: 4px;
+}
+
+.simpleimport-field-preview-empty {
+    font-style: italic;
+    color: #9ca3af;
+}
+
+.simpleimport-field-row.is-drag-over .simpleimport-field-preview-empty {
+    color: #128ab0;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.simpleimport-field-clear {
+    background: transparent;
+    border: 1px solid transparent;
+    color: #9ca3af;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.simpleimport-field-clear:hover {
+    background: #fef2f2;
+    color: #a82e2e;
+    border-color: #fca5a5;
+}
+
+/* === ACTIONS BAR === */
+.simpleimport-mapping-actions {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #e4e8ed;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.simpleimport-ready-indicator {
+    color: #065f46;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.simpleimport-not-ready-indicator {
+    color: #a82e2e;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+    .simpleimport-field-row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+    .simpleimport-field-preview {
+        white-space: normal;
+    }
+}
+
+/* ============================================================
+   MAPPER BODY: split layout with sticky preview sidebar
+   ============================================================ */
+
+.simpleimport-mapping-body {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start; /* required for position: sticky to work */
+    margin-top: 8px;
+}
+
+.simpleimport-mapping-main {
+    flex: 1 1 auto;
+    min-width: 0; /* allow flex shrinking, otherwise content forces overflow */
+}
+
+.simpleimport-preview-sidebar {
+    flex: 0 0 38%;
+    max-width: 38%;
+    position: sticky;
+    top: 32px; /* clear the WP admin bar */
+    background: white;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    max-height: calc(100vh - 80px);
+    display: flex;
+    flex-direction: column;
+}
+
+.simpleimport-preview-header {
+    padding: 12px 14px;
+    border-bottom: 1px solid #e4e8ed;
+    background: #fafbfd;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.simpleimport-preview-header .simpleimport-section-label {
+    margin: 0;
+}
+
+.simpleimport-preview-meta {
+    font-size: 11px;
+    color: #6b7785;
+    font-weight: 500;
+}
+
+.simpleimport-preview-scroll {
+    overflow: auto;
+    flex: 1 1 auto;
+}
+
+.simpleimport-preview-empty {
+    padding: 20px;
+    text-align: center;
+    color: #9ca3af;
+    font-style: italic;
+}
+
+/* === PREVIEW TABLE === */
+.simpleimport-preview-table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    font-size: 12px;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+.simpleimport-preview-table thead th {
+    position: sticky;
+    top: 0;
+    background: #f0f4f8;
+    border-bottom: 1px solid #c5d4e0;
+    z-index: 1;
+}
+
+.simpleimport-preview-th {
+    padding: 8px 10px;
+    text-align: left;
+    font-weight: 600;
+    color: #1a3a52;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 11px;
+    white-space: nowrap;
+    cursor: default;
+    transition: background-color 0.12s;
+    min-width: 100px;
+}
+
+.simpleimport-preview-th-name {
+    display: inline-block;
+    max-width: 140px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: middle;
+}
+
+.simpleimport-preview-th-check {
+    color: #10b981;
+    margin-left: 6px;
+    font-weight: 700;
+}
+
+.simpleimport-preview-th-row,
+.simpleimport-preview-td-row {
+    width: 32px;
+    min-width: 32px;
+    padding: 6px 8px;
+    color: #9ca3af;
+    background: #f7faff;
+    border-right: 1px solid #e4e8ed;
+    text-align: right;
+    font-weight: 600;
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    font-size: 11px;
+}
+
+.simpleimport-preview-table thead th.simpleimport-preview-th-row {
+    background: #eef3f8;
+    z-index: 3;
+}
+
+.simpleimport-preview-th.is-mapped {
+    background: #ecfdf5;
+    color: #065f46;
+}
+
+.simpleimport-preview-th.is-hover {
+    background: #dbeafe !important;
+    color: #1e3a5f;
+}
+
+.simpleimport-preview-td {
+    padding: 6px 10px;
+    border-bottom: 1px solid #f0f0f1;
+    color: #1a3a52;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 200px;
+    cursor: default;
+    transition: background-color 0.12s;
+    vertical-align: top;
+}
+
+.simpleimport-preview-td.is-mapped {
+    background: #fafffd;
+}
+
+.simpleimport-preview-td.is-hover {
+    background: #eff6fc !important;
+}
+
+.simpleimport-preview-empty-cell {
+    color: #d4d8de;
+}
+
+.simpleimport-preview-table tbody tr:hover {
+    background: #fafbfd;
+}
+
+/* === HIGHLIGHT CHIPS WHEN PREVIEW COLUMN HOVERED === */
+.simpleimport-chip.is-hover {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.15);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 1100px) {
+    .simpleimport-mapping-body {
+        flex-direction: column;
+    }
+    .simpleimport-preview-sidebar {
+        flex: 1 1 100%;
+        max-width: 100%;
+        position: static;
+        max-height: 400px;
+    }
+}
+
+/* Body labels - aligned to columns below, so left field row 1 lines up with
+   top of preview sidebar */
+.simpleimport-mapping-body-labels {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+.simpleimport-mapping-body-labels .simpleimport-section-label {
+    margin: 0;
+}
+.simpleimport-mapping-body-labels .simpleimport-section-label:first-child {
+    flex: 1 1 auto;
+}
+.simpleimport-section-label-right {
+    flex: 0 0 38%;
+    max-width: 38%;
+}
+
+@media (max-width: 1100px) {
+    .simpleimport-section-label-right {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}
+
+/* Variation detected banner */
+.simpleimport-variation-banner {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    background: linear-gradient(135deg, #f0f7fb 0%, #ecfdf5 100%);
+    border: 1px solid #c5d4e0;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+}
+.simpleimport-variation-banner-icon {
+    font-size: 24px;
+    line-height: 1;
+}
+.simpleimport-variation-banner strong {
+    color: #1a3a52;
+    font-size: 14px;
+}
+
+/* ============================================================
+   RIGHT COLUMN: stack of preview + variation tree
+   ============================================================ */
+
+.simpleimport-mapping-right {
+    flex: 0 0 38%;
+    max-width: 38%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Each panel in the right column gets its natural height. Override previous sticky/cap. */
+.simpleimport-mapping-right .simpleimport-preview-sidebar {
+    flex: 0 0 auto;
+    max-width: 100%;
+    position: static;
+    max-height: none;
+}
+
+/* Preview scrolls internally only if it's very tall on its own (rare with 5 sample rows) */
+.simpleimport-mapping-right .simpleimport-preview-sidebar .simpleimport-preview-scroll {
+    max-height: none;
+}
+
+/* === VARIATION TREE PANEL === */
+.simpleimport-tree-panel {
+    background: white;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.simpleimport-tree-header {
+    padding: 10px 14px;
+    border-bottom: 1px solid #e4e8ed;
+    background: linear-gradient(135deg, #faf5ff 0%, #fef3c7 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+}
+
+.simpleimport-tree-header .simpleimport-section-label {
+    margin: 0;
+    color: #6b21a8;
+}
+
+.simpleimport-tree-body {
+    padding: 12px;
+    flex: 0 0 auto;
+}
+
+.simpleimport-tree-empty {
+    padding: 20px;
+    text-align: center;
+    color: #6b7785;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.simpleimport-tree-empty code {
+    background: #f7faff;
+    padding: 1px 6px;
+    border-radius: 3px;
+    color: #1a3a52;
+    font-size: 12px;
+}
+
+/* === TREE NODES === */
+.simpleimport-tree-parent {
+    margin-bottom: 8px;
+}
+
+.simpleimport-tree-parent:last-child {
+    margin-bottom: 0;
+}
+
+.simpleimport-tree-parent-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px;
+    background: #f7faff;
+    border-radius: 6px;
+    margin-bottom: 4px;
+}
+
+.simpleimport-tree-parent.is-orphan .simpleimport-tree-parent-row {
+    background: #fffbeb;
+    border: 1px dashed #fbbf24;
+}
+
+.simpleimport-tree-icon {
+    font-size: 14px;
+    line-height: 1;
+}
+
+.simpleimport-tree-parent-name {
+    font-weight: 600;
+    color: #1a3a52;
+    font-size: 13px;
+    flex: 1 1 auto;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.simpleimport-tree-parent-sku {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 11px;
+    color: #6b7785;
+    background: white;
+    padding: 1px 6px;
+    border-radius: 3px;
+    border: 1px solid #e4e8ed;
+}
+
+.simpleimport-tree-orphan-badge {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #92400e;
+    background: #fef3c7;
+    padding: 1px 5px;
+    border-radius: 3px;
+    border: 1px solid #fbbf24;
+    letter-spacing: 0.05em;
+}
+
+.simpleimport-tree-variations {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 20px;
+    border-left: 2px solid #e4e8ed;
+    margin-left: 12px;
+}
+
+.simpleimport-tree-variation {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 8px;
+    font-size: 12px;
+    position: relative;
+}
+
+.simpleimport-tree-variation::before {
+    content: '';
+    position: absolute;
+    left: -20px;
+    top: 50%;
+    width: 18px;
+    height: 0;
+    border-top: 2px solid #e4e8ed;
+}
+
+.simpleimport-tree-variation-sku {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    color: #1a3a52;
+    font-weight: 500;
+    background: #f0f4f8;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-size: 11px;
+    flex-shrink: 0;
+}
+
+.simpleimport-tree-variation-attrs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.simpleimport-tree-attr {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 11px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 3px;
+    padding: 1px 6px;
+    color: #065f46;
+}
+
+.simpleimport-tree-attr-name {
+    text-transform: uppercase;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #047857;
+    opacity: 0.7;
+}
+
+.simpleimport-tree-attr-value {
+    font-weight: 500;
+}
+
+.simpleimport-tree-footnote {
+    padding: 8px 14px;
+    border-top: 1px solid #e4e8ed;
+    background: #fafbfd;
+    font-size: 11px;
+    color: #6b7785;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+/* Responsive: stack on smaller screens */
+@media (max-width: 1100px) {
+    .simpleimport-mapping-right {
+        flex: 1 1 100%;
+        max-width: 100%;
+        position: static;
+        max-height: none;
+    }
+    .simpleimport-mapping-right .simpleimport-preview-sidebar .simpleimport-preview-scroll {
+        max-height: 300px;
+    }
+}
+
+/* Per-field contextual hint (e.g. "✓ WooCommerce Brands (native)" on the Brands row) */
+.simpleimport-field-hint {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 1px 7px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.5;
+    vertical-align: middle;
+    cursor: help;
+}
+.simpleimport-field-hint.is-supported {
+    background: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+.simpleimport-field-hint.is-fallback {
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fbbf24;
+}
+
+/* Background-import reassurance notice */
+.simpleimport-background-notice {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    background: linear-gradient(135deg, #eff6fc 0%, #f0f4f8 100%);
+    border: 1px solid #c5d4e0;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 16px 0;
+}
+.simpleimport-background-notice-icon {
+    flex-shrink: 0;
+    padding-top: 2px;
+}
+.simpleimport-background-notice-text strong {
+    color: #1a3a52;
+    font-size: 14px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 4px;
+}
+.simpleimport-background-notice-detail {
+    color: #4a5560;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* === EXPRESSION-BASED MAPPING UI === */
+.simpleimport-mapping-body-labels-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex: 1 1 auto;
+}
+.simpleimport-mapping-actions-inline {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+/* Text input for expressions */
+.simpleimport-field-input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #c5d4e0;
+    border-radius: 6px;
+    background: white;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 13px;
+    color: #1a3a52;
+    transition: border-color 0.12s, box-shadow 0.12s;
+}
+.simpleimport-field-input:focus {
+    outline: none;
+    border-color: #2271b1;
+    box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.15);
+}
+.simpleimport-field-input.is-mapped {
+    background: #fafffd;
+    border-color: #a7f3d0;
+}
+.simpleimport-field-input::placeholder {
+    color: #9ca3af;
+    font-style: italic;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* === TOKEN INPUT === */
+.simpleimport-token-input-wrap {
+    position: relative;
+    width: 100%;
+}
+.simpleimport-token-input {
+    height: 36px;
+    padding: 4px 10px;
+    border: 1px solid #c5d4e0;
+    border-radius: 6px;
+    background: white;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 13px;
+    color: #1a3a52;
+    line-height: 26px; /* fits 24px-tall pills with breathing room */
+    transition: border-color 0.12s, box-shadow 0.12s;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    box-sizing: border-box;
+}
+.simpleimport-token-input:focus {
+    outline: none;
+    border-color: #2271b1;
+    box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.15);
+}
+.simpleimport-token-input.has-content {
+    background: #fafffd;
+    border-color: #a7f3d0;
+}
+.simpleimport-token-input-wrap.is-drag-over .simpleimport-token-input {
+    border-color: #2271b1;
+    border-style: dashed;
+    background: #eff6fc;
+}
+.simpleimport-token-input-placeholder {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #9ca3af;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* Token pill - atomic, deletes as a whole */
+.simpleimport-token {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    height: 22px;
+    padding: 0 3px 0 9px;
+    margin: 0 6px;
+    background: linear-gradient(135deg, #eff6fc 0%, #ecfdf5 100%);
+    border: 1px solid #a7f3d0;
+    border-radius: 11px;
+    color: #065f46;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    font-weight: 500;
+    user-select: none;
+    vertical-align: middle;
+    line-height: 20px;
+    cursor: default;
+    box-sizing: border-box;
+}
+.simpleimport-token-label {
+    user-select: none;
+    line-height: 1;
+}
+.simpleimport-token-x {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    margin-left: 3px;
+    border-radius: 50%;
+    background: rgba(4, 120, 87, 0.12);
+    color: #047857;
+    cursor: pointer;
+    font-size: 12px;
+    line-height: 1;
+    font-weight: 700;
+    user-select: none;
+    transition: background-color 0.12s, color 0.12s, transform 0.12s;
+}
+.simpleimport-token-x:hover {
+    background: #dc2626;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* === FIELD GROUP HEADERS (Yoast SEO, etc.) === */
+.simpleimport-field-group-header {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin: 16px 0 4px;
+    padding: 6px 12px;
+    border-top: 1px solid #e4e8ed;
+    border-bottom: 1px dashed #e4e8ed;
+    background: linear-gradient(180deg, #fafbfd 0%, transparent 100%);
+}
+.simpleimport-field-group-header:first-child {
+    margin-top: 8px;
+}
+.simpleimport-field-group-icon {
+    font-size: 14px;
+}
+.simpleimport-field-group-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1a3a52;
+    letter-spacing: 0.02em;
+}
+.simpleimport-field-group-subtitle {
+    font-size: 11px;
+    color: #6b7785;
+    font-weight: 400;
+    font-style: italic;
+}
+.simpleimport-field-row.is-grouped {
+    margin-left: 16px;
+}
+/* Info icon next to field label for hint text */
+.simpleimport-field-hint-info {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    margin-left: 2px;
+    border-radius: 50%;
+    background: #f0f4f8;
+    color: #6b7785;
+    font-size: 11px;
+    cursor: help;
+}
+.simpleimport-field-hint-info:hover {
+    background: #c5d4e0;
+    color: #1a3a52;
+}
+
+/* === SIDEBAR CHIP STRIP === */
+/* Compact chip mini-strip inside the right sidebar.
+   Always reachable while scrolling through fields. */
+.simpleimport-sidebar-chips {
+    background: white;
+    border: 1px solid #e4e8ed;
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+}
+.simpleimport-sidebar-chips-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #6b7785;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.simpleimport-sidebar-chips-count {
+    background: #eff6fc;
+    color: #1a5a9e;
+    padding: 1px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 700;
+}
+/* Compact chip variant - smaller for sidebar use */
+.simpleimport-columns-chips-compact .simpleimport-chip {
+    padding: 3px 8px;
+    font-size: 11px;
+}
+.simpleimport-columns-chips-compact {
+    gap: 4px;
+}
+
+/* === DRAG-IN-PROGRESS STATES === */
+/* When the input is the current drop target, give the caret extra visibility */
+.simpleimport-token-input.is-drag-target {
+    caret-color: #128ab0;
+}
+.simpleimport-token-input.is-drag-target::after {
+    /* Subtle drop-target hint */
+    content: '';
+}
+/* Pulse animation on the input border while drag is over it */
+.simpleimport-token-input-wrap.is-drag-over .simpleimport-token-input {
+    animation: simpleimport-drop-pulse 1.2s ease-in-out infinite;
+    border-style: dashed;
+}
+@keyframes simpleimport-drop-pulse {
+    0%, 100% { box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.15); }
+    50% { box-shadow: 0 0 0 4px rgba(34, 113, 177, 0.25); }
+}
+
+/* Pill currently being dragged (within a field, to another field, etc.) */
+.simpleimport-token.is-dragging {
+    opacity: 0.4;
+}
+
+/* === RENDERED HTML PREVIEW === */
+/* The rendered HTML view inside the tooltip - shows formatting in action */
+.simpleimport-field-preview-tooltip-rendered {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 12px;
+    line-height: 1.5;
+    color: white;
+    padding: 6px 8px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 4px;
+    margin-bottom: 4px;
+}
+.simpleimport-field-preview-tooltip-rendered * {
+    /* Reset any margins so the preview is compact */
+    margin: 0;
+}
+.simpleimport-field-preview-tooltip-rendered p {
+    margin: 0 0 4px;
+}
+.simpleimport-field-preview-tooltip-rendered p:last-child {
+    margin-bottom: 0;
+}
+.simpleimport-field-preview-tooltip-rendered a {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+.simpleimport-field-preview-tooltip-rendered img {
+    max-width: 100%;
+    max-height: 80px;
+    border-radius: 3px;
+}
+.simpleimport-field-preview-tooltip-rendered h1,
+.simpleimport-field-preview-tooltip-rendered h2,
+.simpleimport-field-preview-tooltip-rendered h3,
+.simpleimport-field-preview-tooltip-rendered h4 {
+    font-size: 13px;
+    margin: 0 0 4px;
+    font-weight: 600;
+}
+
+/* Raw template view in tooltip - shown below rendered for reference */
+.simpleimport-field-preview-tooltip-raw {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 4px 8px;
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 4px;
+    word-break: break-all;
+}
+
+/* Inline chip - also render HTML inline so users see formatting at a glance */
+.simpleimport-field-preview-value {
+    /* Keep the existing chip style but let HTML render inside */
+}
+.simpleimport-field-preview-value * {
+    /* Reset margins for inline display */
+    margin: 0;
+    padding: 0;
+    display: inline;
+}
+.simpleimport-field-preview-value br {
+    display: inline;
+    content: ' ';
+}
+
+/* === IMPORT MODE PANEL === */
+.simpleimport-mode-panel {
+    margin-top: 16px;
+    padding: 14px 16px;
+    background: linear-gradient(180deg, #fafbfd 0%, #ffffff 100%);
+    border: 1px solid #e4e8ed;
+    border-radius: 8px;
+}
+.simpleimport-mode-panel-header {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-bottom: 12px;
+}
+.simpleimport-mode-panel-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1a3a52;
+}
+.simpleimport-mode-panel-hint {
+    font-size: 12px;
+    color: #6b7785;
+}
+.simpleimport-mode-panel-controls {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+.simpleimport-mode-options {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1 1 auto;
+    min-width: 280px;
+}
+.simpleimport-mode-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 12px;
+    background: white;
+    border: 1px solid #e4e8ed;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border-color 0.12s, background-color 0.12s;
+}
+.simpleimport-mode-option:hover {
+    border-color: #c5d4e0;
+    background: #fafbfd;
+}
+.simpleimport-mode-option.is-selected {
+    border-color: #128ab0;
+    background: #eff6fc;
+}
+.simpleimport-mode-option input[type=radio] {
+    margin-top: 3px;
+}
+.simpleimport-mode-option-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #1a3a52;
+    display: block;
+}
+.simpleimport-mode-option-desc {
+    font-size: 11px;
+    color: #6b7785;
+    display: block;
+    margin-top: 2px;
+}
+.simpleimport-mode-option > div {
+    /* in case the label parts go in a flex column wrapper */
+    display: flex;
+    flex-direction: column;
+}
+
+.simpleimport-match-key {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 150px;
+}
+.simpleimport-match-key-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #6b7785;
+    font-weight: 600;
+}
+.simpleimport-match-key-select {
+    padding: 7px 10px;
+    border: 1px solid #c5d4e0;
+    border-radius: 6px;
+    background: white;
+    font-size: 13px;
+    color: #1a3a52;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-weight: 600;
+}
+.simpleimport-match-key-select:focus {
+    outline: none;
+    border-color: #128ab0;
+    box-shadow: 0 0 0 2px rgba(18, 138, 176, 0.15);
+}
+
+/* === STAT TILES - ZERO STATE === */
+/* Tiles with a zero count are faded so live numbers stand out */
+.simpleimport-stat.is-zero {
+    opacity: 0.45;
+}
+.simpleimport-stat.is-zero .stat-value {
+    color: #9ca3af;
+}
+
+/* === RESULT SUMMARY === */
+/* Plain-language outcome line shown after completion */
+.simpleimport-result-summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: linear-gradient(135deg, #ecfdf5 0%, #eff6fc 100%);
+    border: 1px solid #a7f3d0;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #1a3a52;
+    line-height: 1.5;
+}
+.simpleimport-result-summary-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: #10b981;
+    color: white;
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+.simpleimport-result-summary-text {
+    flex: 1 1 auto;
+}
+.simpleimport-result-summary-text strong {
+    font-weight: 600;
+    color: #065f46;
+}
+
+/* === ROLE BADGES + EDITABLE NAME === */
+.simpleimport-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.simpleimport-role-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    border-radius: 10px;
+    flex-shrink: 0;
+    cursor: help;
+}
+.simpleimport-role-original {
+    background: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+.simpleimport-role-reimport {
+    background: #eff6fc;
+    color: #1a5a9e;
+    border: 1px solid #bfdbfe;
+}
+
+.simpleimport-editable-name {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #1a3a52;
+    transition: background-color 0.12s;
+    max-width: 280px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.simpleimport-editable-name:hover {
+    background: #f0f4f8;
+}
+.simpleimport-editable-name.is-placeholder {
+    color: #9ca3af;
+    font-style: italic;
+}
+.simpleimport-editable-name-pencil {
+    opacity: 0;
+    color: #6b7785;
+    font-size: 11px;
+    transition: opacity 0.12s;
+}
+.simpleimport-editable-name:hover .simpleimport-editable-name-pencil {
+    opacity: 1;
+}
+.simpleimport-editable-name-input {
+    padding: 4px 8px;
+    border: 1px solid #128ab0;
+    border-radius: 4px;
+    background: white;
+    font-size: 13px;
+    color: #1a3a52;
+    min-width: 220px;
+    max-width: 280px;
+}
+.simpleimport-editable-name-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(18, 138, 176, 0.15);
+}
+
+/* === BATCH SIZE CONTROL === */
+.simpleimport-batch-row {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px dashed #e4e8ed;
+}
+.simpleimport-batch-label {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #6b7785;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.simpleimport-batch-hint {
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: normal;
+    color: #9ca3af;
+    font-size: 11px;
+}
+.simpleimport-batch-hint-strong {
+    font-size: 11px;
+    color: #6b7785;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    margin-left: 8px;
+    padding: 4px 8px;
+    background: #f7faff;
+    border-radius: 4px;
+}
+.simpleimport-batch-controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.simpleimport-batch-preset {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 6px 14px;
+    background: white;
+    border: 1px solid #c5d4e0;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border-color 0.12s, background-color 0.12s;
+    min-width: 70px;
+}
+.simpleimport-batch-preset:hover {
+    border-color: #128ab0;
+    background: #f7faff;
+}
+.simpleimport-batch-preset.is-selected {
+    border-color: #128ab0;
+    background: #eff6fc;
+}
+.simpleimport-batch-preset-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #1a3a52;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+.simpleimport-batch-preset-value {
+    font-size: 13px;
+    color: #6b7785;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+.simpleimport-batch-preset.is-selected .simpleimport-batch-preset-value {
+    color: #128ab0;
+    font-weight: 600;
+}
+.simpleimport-batch-custom {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    background: white;
+    border: 1px solid #c5d4e0;
+    border-radius: 6px;
+}
+.simpleimport-batch-custom-label {
+    font-size: 11px;
+    color: #6b7785;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.simpleimport-batch-custom-input {
+    width: 70px;
+    padding: 4px 6px;
+    border: 1px solid #e4e8ed;
+    border-radius: 4px;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 13px;
+    color: #1a3a52;
+}
+.simpleimport-batch-custom-input:focus {
+    outline: none;
+    border-color: #128ab0;
+    box-shadow: 0 0 0 2px rgba(18, 138, 176, 0.15);
+}
+
+/* === LIVE LOG TABLE === */
+.simpleimport-live-log {
+    margin-top: 20px;
+    background: white;
+    border: 1px solid #e4e8ed;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+}
+.simpleimport-live-log-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+    background: linear-gradient(180deg, #fafbfd 0%, #ffffff 100%);
+    border-bottom: 1px solid #e4e8ed;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+.simpleimport-live-log-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1a3a52;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+.simpleimport-live-log-pulse {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    background: #ecfdf5;
+    color: #10b981;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    animation: simpleimport-pulse 1.5s ease-in-out infinite;
+}
+@keyframes simpleimport-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+.simpleimport-live-log-filters {
+    display: flex;
+    gap: 4px;
+}
+.simpleimport-live-log-filter {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+    color: #6b7785;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    transition: all 0.12s;
+}
+.simpleimport-live-log-filter:hover {
+    background: #f7faff;
+    color: #1a3a52;
+}
+.simpleimport-live-log-filter.is-active {
+    background: #eff6fc;
+    border-color: #128ab0;
+    color: #128ab0;
+}
+.simpleimport-live-log-filter-count {
+    display: inline-block;
+    min-width: 20px;
+    padding: 1px 6px;
+    background: rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 700;
+}
+.simpleimport-live-log-filter.is-active .simpleimport-live-log-filter-count {
+    background: #128ab0;
+    color: white;
+}
+.simpleimport-live-log-body {
+    max-height: 360px;
+    overflow-y: auto;
+    background: #0f1419;
+    color: #e4e8ed;
+}
+.simpleimport-live-log-empty {
+    padding: 32px;
+    text-align: center;
+    color: #6b7785;
+    font-style: italic;
+    font-size: 13px;
+}
+.simpleimport-live-log-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+}
+.simpleimport-live-log-table tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    transition: background-color 0.12s;
+}
+.simpleimport-live-log-table tr:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+.simpleimport-live-log-table td {
+    padding: 5px 10px;
+    vertical-align: top;
+    color: #c9d1d9;
+}
+.simpleimport-live-log-table .sl-icon {
+    width: 20px;
+    font-weight: 700;
+    text-align: center;
+    font-size: 13px;
+}
+.simpleimport-live-log-table .sl-row {
+    width: 50px;
+    color: #6b7785;
+    font-size: 11px;
+}
+.simpleimport-live-log-table .sl-message {
+    color: #c9d1d9;
+    word-break: break-word;
+}
+.simpleimport-live-log-table .sl-entity {
+    color: #6b7785;
+    font-size: 11px;
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* Status-specific row coloring (subtle - just the icon + accent) */
+.simpleimport-live-log-table .sl-imported .sl-icon { color: #10b981; }
+.simpleimport-live-log-table .sl-updated  .sl-icon { color: #3b82f6; }
+.simpleimport-live-log-table .sl-skipped  .sl-icon { color: #9ca3af; }
+.simpleimport-live-log-table .sl-failed   .sl-icon { color: #ef4444; }
+.simpleimport-live-log-table .sl-warning  .sl-icon { color: #f59e0b; }
+.simpleimport-live-log-table .sl-info     .sl-icon { color: #6b7785; }
+
+.simpleimport-live-log-table .sl-failed .sl-message { color: #fca5a5; }
+.simpleimport-live-log-table .sl-warning .sl-message { color: #fcd34d; }
+
+.simpleimport-live-log-jump {
+    position: absolute;
+    bottom: 12px;
+    right: 16px;
+    padding: 6px 12px;
+    background: #128ab0;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(18, 138, 176, 0.4);
+    transition: transform 0.12s;
+}
+.simpleimport-live-log-jump:hover {
+    transform: translateY(-1px);
+    background: #0f7290;
+}
+
+/* === SCHEDULED IMPORTS === */
+.simpleimport-source-options {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.simpleimport-source-type {
+    display: inline-block;
+    padding: 2px 8px;
+    background: #eff6fc;
+    color: #1a5a9e;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+.simpleimport-schedule-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.simpleimport-form-row {
+    margin-bottom: 16px;
+}
+.simpleimport-form-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #1a3a52;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+.simpleimport-form-hint {
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: normal;
+    color: #9ca3af;
+    font-size: 11px;
+}
+.simpleimport-form-input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #c5d4e0;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #1a3a52;
+    background: white;
+}
+.simpleimport-form-input:focus {
+    outline: none;
+    border-color: #128ab0;
+    box-shadow: 0 0 0 2px rgba(18, 138, 176, 0.15);
+}
+.simpleimport-pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+.simpleimport-pill-green {
+    background: #ecfdf5;
+    color: #065f46;
+}
+.simpleimport-pill-grey {
+    background: #f0f0f1;
+    color: #6b7785;
+}
+.simpleimport-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    gap: 12px;
+}
+
+/* === IMPORT LIST TOOLBAR (filter + bulk actions) === */
+.simpleimport-list-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    background: #fafbfd;
+    border: 1px solid #e4e8ed;
+    border-radius: 8px;
+}
+.simpleimport-list-toolbar-filters,
+.simpleimport-list-toolbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.simpleimport-toolbar-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7785;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+.simpleimport-toolbar-count {
+    font-size: 12px;
+    color: #6b7785;
+    margin-left: 4px;
+}
+.simpleimport-toolbar-selected {
+    display: inline-block;
+    padding: 4px 10px;
+    background: #eff6fc;
+    color: #1a5a9e;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.simpleimport-mapping-table tr.is-selected {
+    background: #eff6fc;
+}
+.simpleimport-mapping-table input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.simpleimport-form-help {
+    margin-top: 6px;
+    padding: 8px 10px;
+    background: #f7faff;
+    border-left: 3px solid #128ab0;
+    border-radius: 4px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #1a3a52;
+}
+.simpleimport-form-help strong {
+    color: #128ab0;
+}
+
+/* === URL FIELD INLINE STATUS INDICATOR === */
+.simpleimport-url-input-wrapper {
+    position: relative;
+}
+.simpleimport-url-input-wrapper .simpleimport-form-input {
+    padding-right: 130px; /* leave room for the status badge */
+}
+.simpleimport-url-status {
+    position: absolute;
+    top: 50%;
+    right: 8px;
+    transform: translateY(-50%);
+    font-size: 12px;
+    font-weight: 600;
+    pointer-events: none;
+}
+.simpleimport-url-status-testing {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    background: #f0f4f8;
+    color: #6b7785;
+    border-radius: 12px;
+}
+.simpleimport-url-status-ok {
+    display: inline-block;
+    padding: 4px 10px;
+    background: #ecfdf5;
+    color: #065f46;
+    border-radius: 12px;
+    cursor: help;
+}
+.simpleimport-url-status-bad {
+    display: inline-block;
+    padding: 4px 10px;
+    background: #fef2f2;
+    color: #a82e2e;
+    border-radius: 12px;
+    cursor: help;
+}
+.simpleimport-spinner-mini {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 2px solid #c5d4e0;
+    border-top-color: #128ab0;
+    border-radius: 50%;
+    animation: simpleimport-spin 0.8s linear infinite;
+}
+@keyframes simpleimport-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* === ROW-N BADGE on preview chip === */
+/* Subtle visual cue when the preview is from a row other than #1.
+   Helps users understand "your mapping IS working, the data just
+   lives in a later row" (common with variable-product CSVs where
+   parent fields are in row 1 and variation fields in rows 2+). */
+.simpleimport-field-preview-value.is-from-later-row {
+    /* Slightly muted so the user knows it's not the literal first row */
+    opacity: 0.85;
+}
+.simpleimport-field-preview-row-badge {
+    display: inline-block;
+    margin-left: 4px;
+    padding: 1px 5px;
+    font-size: 9px;
+    font-weight: 700;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    color: #6b7785;
+    background: #f0f4f8;
+    border: 1px solid #c5d4e0;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    cursor: help;
+}
+
+/* === BRAND HEADER === */
+.simpleimport-brand-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0 0 24px 0;
+    padding: 0;
+}
+.simpleimport-brand-logo {
+    display: block;
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    /* The PNG is already on a black background; let it sit cleanly. If the
+       user supplies a transparent SVG, the dark border below adds a subtle
+       container that looks intentional rather than naked. */
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.simpleimport-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.simpleimport-brand-text h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a3a52;
+    line-height: 1.2;
+}
+.simpleimport-brand-suffix {
+    color: #6b7785;
+    font-weight: 400;
+    font-size: 18px;
+}
+.simpleimport-brand-text .tagline {
+    margin: 0;
+    color: #6b7785;
+    font-size: 13px;
+}
+.simpleimport-pill-warn {
+    background: #fef9e7;
+    color: #92400e;
+    cursor: help;
+}
+
+/* === SCHEDULE WIZARD === */
+.simpleimport-wizard-steps {
+    display: flex;
+    gap: 0;
+    margin: 0 0 24px 0;
+    padding: 12px 16px;
+    background: #f7faff;
+    border: 1px solid #e4e8ed;
+    border-radius: 8px;
+}
+.simpleimport-wizard-step {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 8px;
+    font-size: 12px;
+    color: #9ca3af;
+    border-right: 1px solid #e4e8ed;
+}
+.simpleimport-wizard-step:last-child { border-right: none; }
+.simpleimport-wizard-step.is-current {
+    color: #128ab0;
+    font-weight: 600;
+}
+.simpleimport-wizard-step.is-past {
+    color: #065f46;
+}
+.simpleimport-wizard-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #e4e8ed;
+    color: #6b7785;
+    font-weight: 700;
+    font-size: 11px;
+}
+.simpleimport-wizard-step.is-current .simpleimport-wizard-step-num {
+    background: #128ab0;
+    color: white;
+}
+.simpleimport-wizard-step.is-past .simpleimport-wizard-step-num {
+    background: #065f46;
+    color: white;
+}
+.simpleimport-wizard-body {
+    min-height: 200px;
+    margin-bottom: 16px;
+}
+.simpleimport-wizard-footer {
+    display: flex;
+    gap: 8px;
+    padding-top: 16px;
+    border-top: 1px solid #e4e8ed;
+    align-items: center;
+    justify-content: flex-end;
+}
+.simpleimport-wizard-footer button:last-child {
+    margin-left: auto;
+}
+.simpleimport-wizard-review {
+    background: #f7faff;
+    border: 1px solid #e4e8ed;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+.simpleimport-wizard-review-row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid #e4e8ed;
+    align-items: start;
+}
+.simpleimport-wizard-review-row:last-child { border-bottom: none; }
+.simpleimport-wizard-review-label {
+    font-weight: 600;
+    color: #6b7785;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+.simpleimport-wizard-review code {
+    background: white;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+    color: #1a3a52;
+    word-break: break-all;
+}
+
+/* === INLINE CONTENT TYPE CHOOSER === */
+.simpleimport-content-type-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+}
+.simpleimport-content-type-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px;
+    border: 2px solid #e4e8ed;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.15s;
+    text-align: left;
+}
+.simpleimport-content-type-card:hover {
+    border-color: #128ab0;
+    background: #f7faff;
+}
+.simpleimport-content-type-card.is-selected {
+    border-color: #128ab0;
+    background: #eff6fc;
+}
+.simpleimport-content-type-icon {
+    font-size: 28px;
+}
+.simpleimport-content-type-label {
+    font-weight: 700;
+    color: #1a3a52;
+    font-size: 14px;
+}
+.simpleimport-content-type-desc {
+    color: #6b7785;
+    font-size: 11px;
+}
+
+/* === SOURCE TABS (file upload vs URL) === */
+.simpleimport-source-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #e4e8ed;
+}
+.simpleimport-source-tab {
+    padding: 10px 16px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: #6b7785;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+.simpleimport-source-tab:hover {
+    color: #128ab0;
+}
+.simpleimport-source-tab.is-active {
+    color: #128ab0;
+    border-bottom-color: #128ab0;
+}
+
+/* ===== FREE TIER: PRO BADGE & LOCKED STATES ===== */
+
+.simpleimport-pro-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    color: white;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border-radius: 3px;
+    margin-left: 6px;
+    vertical-align: middle;
+}
+
+/* Locked Pro card in content-type chooser */
+
+/* Upload step Pro hint card */
+
+/* ===== PRO UPGRADE TAB (full sales page) ===== */
+
+.simpleimport-pro-tab-feature-body h3 {
+    margin: 0 0 4px 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a2332;
+}
+.simpleimport-pro-tab-feature-body p {
+    margin: 0;
+    font-size: 12.5px;
+    color: #4a5560;
+    line-height: 1.5;
+}
+
+.simpleimport-pro-tab-footer p {
+    margin: 0;
+    font-size: 13px;
+    color: #6b7785;
+    font-style: italic;
+}
+.simpleimport-pro-tab-footer a {
+    color: #128ab0;
+    font-weight: 600;
+    text-decoration: none;
+    font-style: normal;
+}
+.simpleimport-pro-tab-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Pro Features tab styling - subtle gold accent in nav */
+.simpleimport-tabs 
+.simpleimport-tabs .simpleimport-tab-pro:hover {
+    color: #92400e;
+    border-bottom-color: #f59e0b;
+}
+.simpleimport-tabs .simpleimport-tab-pro.active {
+    color: #92400e;
+    border-bottom-color: #f59e0b;
+}
+
+/* ===========================================================
+   PRODUCT PREVIEW CARD (right sidebar, below PreviewSidebar)
+   Shows a live product-card mockup based on current mapping.
+   Available in both free and Pro - visibility/trust feature.
+   =========================================================== */
+.simpleimport-product-preview {
+    margin-top: 16px;
+    background: #fff;
+    border: 1px solid #e8e2d6;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.simpleimport-product-preview-empty {
+    background: #fafaf7;
+    border-style: dashed;
+}
+.simpleimport-product-preview-header {
+    padding: 10px 14px;
+    background: #fafaf7;
+    border-bottom: 1px solid #e8e2d6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+.simpleimport-product-preview-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1a1612;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+.simpleimport-product-preview-row-meta {
+    font-size: 11px;
+    color: #7a7165;
+    font-family: ui-monospace, monospace;
+}
+.simpleimport-product-preview-empty-msg {
+    padding: 28px 18px;
+    text-align: center;
+}
+.simpleimport-product-preview-empty-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+    opacity: 0.5;
+}
+.simpleimport-product-preview-empty-text {
+    color: #7a7165;
+    font-size: 13px;
+    line-height: 1.4;
+}
+.simpleimport-product-preview-card {
+    padding: 14px;
+}
+.simpleimport-product-preview-image-wrap {
+    width: 100%;
+    height: 160px;
+    max-height: 160px;
+    background: #fafaf7;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 12px;
+    position: relative;
+    border: 1px solid #f4ede3;
+}
+.simpleimport-product-preview-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.simpleimport-product-preview-image-fallback {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #fafaf7 0%, #f4ede3 100%);
+}
+.simpleimport-product-preview-placeholder-icon {
+    font-size: 28px;
+    opacity: 0.4;
+    line-height: 1;
+}
+.simpleimport-product-preview-placeholder-text {
+    font-size: 10px;
+    color: #7a7165;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+}
+.simpleimport-product-preview-body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.simpleimport-product-preview-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1612;
+    line-height: 1.3;
+}
+.simpleimport-product-preview-brand {
+    font-size: 12px;
+    color: #7a7165;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-weight: 500;
+}
+.simpleimport-product-preview-prices {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+.simpleimport-product-preview-regular {
+    font-size: 17px;
+    font-weight: 600;
+    color: #d05945;
+}
+.simpleimport-product-preview-sale {
+    font-size: 17px;
+    font-weight: 700;
+    color: #d05945;
+}
+.simpleimport-product-preview-regular-strike {
+    font-size: 13px;
+    color: #7a7165;
+    text-decoration: line-through;
+}
+.simpleimport-product-preview-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin-top: 6px;
+    padding-top: 8px;
+    border-top: 1px solid #f4ede3;
+}
+.simpleimport-product-preview-meta-item {
+    font-size: 12px;
+    color: #4a423a;
+    font-family: ui-monospace, monospace;
+}
+.simpleimport-product-preview-meta-item strong {
+    color: #1a1612;
+    font-weight: 600;
+}
+.simpleimport-product-preview-desc {
+    font-size: 12px;
+    color: #4a423a;
+    line-height: 1.45;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #f4ede3;
+    font-style: italic;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.simpleimport-product-preview-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px;
+    background: #fafaf7;
+    border-top: 1px solid #e8e2d6;
+}
+.simpleimport-product-preview-nav-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: white;
+    border: 1px solid #e8e2d6;
+    color: #1a1612;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s;
+    padding: 0;
+}
+.simpleimport-product-preview-nav-btn:hover {
+    border-color: #d05945;
+    color: #d05945;
+    background: #f4d9d2;
+}
+.simpleimport-product-preview-nav-status {
+    font-size: 12px;
+    color: #4a423a;
+    font-family: ui-monospace, monospace;
+    font-weight: 500;
+    min-width: 50px;
+    text-align: center;
+}

@@ -1,0 +1,3 @@
+2026-12-12T16:11:42+00:00 INFO Email "customer_verify_email" for user #1 sent CONTEXT: {"email_type":"customer_verify_email","status":"sent","recipient":"divansh.core@gmail.com","user":1}
+2026-12-12T16:38:39+00:00 INFO Email "admin_payment_gateway_enabled" sent CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"sent","recipient":"divansh.core@gmail.com","WC_Razorpay":null}
+2026-12-12T23:53:54+00:00 INFO Email "cancelled_order" for order #8530983649746 sent CONTEXT: {"email_type":"cancelled_order","status":"sent","recipient":"divansh.core@gmail.com","order":8530983649746}

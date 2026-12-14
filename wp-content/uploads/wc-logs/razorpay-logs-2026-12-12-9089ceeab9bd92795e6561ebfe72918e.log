@@ -1,0 +1,128 @@
+2026-12-12T16:38:40+00:00 INFO Creating razorpay webhook
+2026-12-12T16:38:41+00:00 INFO createOneCCAddressSyncCron: attempting to schedule daily cron
+2026-12-12T16:38:41+00:00 INFO createOneCCAddressSyncCron: scheduled at 2026-12-12 18:30:00
+2026-12-12T16:38:41+00:00 INFO create one_cc_plugin_sync_cron successful
+2026-12-12T16:39:21+00:00 INFO Running webhook cron.
+2026-12-12T16:39:21+00:00 INFO Webhook cron execution completed.
+2026-12-12T16:44:23+00:00 INFO Running webhook cron.
+2026-12-12T16:44:23+00:00 INFO Webhook cron execution completed.
+2026-12-12T16:49:21+00:00 INFO Running webhook cron.
+2026-12-12T16:49:21+00:00 INFO Webhook cron execution completed.
+2026-12-12T16:54:21+00:00 INFO Running webhook cron.
+2026-12-12T16:54:21+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:00:33+00:00 INFO Running webhook cron.
+2026-12-12T17:00:33+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:04:35+00:00 INFO Running webhook cron.
+2026-12-12T17:04:35+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:10:38+00:00 INFO Running webhook cron.
+2026-12-12T17:10:38+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:14:46+00:00 INFO Running webhook cron.
+2026-12-12T17:14:46+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:26:49+00:00 INFO Running webhook cron.
+2026-12-12T17:26:49+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:30:33+00:00 INFO Running webhook cron.
+2026-12-12T17:30:33+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:34:51+00:00 INFO Running webhook cron.
+2026-12-12T17:34:51+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:40:55+00:00 INFO Running webhook cron.
+2026-12-12T17:40:55+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:44:54+00:00 INFO Running webhook cron.
+2026-12-12T17:44:54+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:50:49+00:00 INFO Running webhook cron.
+2026-12-12T17:50:49+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:54:23+00:00 INFO Running webhook cron.
+2026-12-12T17:54:23+00:00 INFO Webhook cron execution completed.
+2026-12-12T17:55:51+00:00 INFO Called process_payment with params order_id 8530983649746
+2026-12-12T17:55:51+00:00 INFO Set transient with key razorpay_wc_order_id params order_id 8530983649746
+2026-12-12T17:55:52+00:00 INFO getRazorpayPaymentParams 8530983649746
+2026-12-12T17:55:52+00:00 INFO createOrGetRazorpayOrderId 8530983649746 and is1ccCheckout is set to no
+2026-12-12T17:55:52+00:00 INFO Called createOrGetRazorpayOrderId with params orderId 8530983649746 and is_magic_checkout_order is set to no
+2026-12-12T17:55:52+00:00 INFO razorpayOrderId  | sessionKey razorpay_order_id8530983649746
+2026-12-12T17:55:52+00:00 INFO Called createRazorpayOrderId with params orderId 8530983649746 and sessionKey razorpay_order_id8530983649746
+2026-12-12T17:55:52+00:00 INFO Called getOrderCreationData with params orderId 8530983649746
+2026-12-12T17:55:52+00:00 INFO Called getOrderCreationData with params orderId 8530983649746 and is1ccOrder is set to no
+2026-12-12T17:55:52+00:00 INFO For order 8530983649746
+2026-12-12T17:55:52+00:00 INFO {"receipt":"8530983649746","amount":639300,"currency":"INR","payment_capture":1,"app_offer":0,"notes":{"woocommerce_order_id":"8530983649746","woocommerce_order_number":"8530983649746"}}
+2026-12-12T17:55:53+00:00 INFO Meta data saved for Order ID 8530983649746 with key razorpay_order_id8530983649746 and value order_UBE1zEWlz0h8Co.
+2026-12-12T17:55:53+00:00 INFO For order session key razorpay_order_id8530983649746
+2026-12-12T17:57:29+00:00 INFO getRazorpayPaymentParams 8530983649746
+2026-12-12T17:57:29+00:00 INFO createOrGetRazorpayOrderId 8530983649746 and is1ccCheckout is set to no
+2026-12-12T17:57:29+00:00 INFO Called createOrGetRazorpayOrderId with params orderId 8530983649746 and is_magic_checkout_order is set to no
+2026-12-12T17:57:29+00:00 INFO razorpayOrderId order_UBE1zEWlz0h8Co | sessionKey razorpay_order_id8530983649746
+2026-12-12T17:57:29+00:00 INFO Called verifyOrderAmount with params orderId 8530983649746 and rzporderId order_UBE1zEWlz0h8Co
+2026-12-12T17:57:29+00:00 INFO Called getOrderCreationData with params orderId 8530983649746
+2026-12-12T17:57:29+00:00 INFO Called getOrderCreationData with params orderId 8530983649746 and is1ccOrder is set to no
+2026-12-12T17:57:56+00:00 INFO getRazorpayPaymentParams 8530983649746
+2026-12-12T17:57:56+00:00 INFO createOrGetRazorpayOrderId 8530983649746 and is1ccCheckout is set to no
+2026-12-12T17:57:56+00:00 INFO Called createOrGetRazorpayOrderId with params orderId 8530983649746 and is_magic_checkout_order is set to no
+2026-12-12T17:57:56+00:00 INFO razorpayOrderId order_UBE1zEWlz0h8Co | sessionKey razorpay_order_id8530983649746
+2026-12-12T17:57:56+00:00 INFO Called verifyOrderAmount with params orderId 8530983649746 and rzporderId order_UBE1zEWlz0h8Co
+2026-12-12T17:57:56+00:00 INFO Called getOrderCreationData with params orderId 8530983649746
+2026-12-12T17:57:56+00:00 INFO Called getOrderCreationData with params orderId 8530983649746 and is1ccOrder is set to no
+2026-12-12T17:59:22+00:00 INFO Running webhook cron.
+2026-12-12T17:59:22+00:00 INFO Webhook cron execution completed.
+2026-12-12T18:00:30+00:00 INFO getRazorpayPaymentParams 8530983649746
+2026-12-12T18:00:30+00:00 INFO createOrGetRazorpayOrderId 8530983649746 and is1ccCheckout is set to no
+2026-12-12T18:00:30+00:00 INFO Called createOrGetRazorpayOrderId with params orderId 8530983649746 and is_magic_checkout_order is set to no
+2026-12-12T18:00:30+00:00 INFO razorpayOrderId order_UBE1zEWlz0h8Co | sessionKey razorpay_order_id8530983649746
+2026-12-12T18:00:30+00:00 INFO Called verifyOrderAmount with params orderId 8530983649746 and rzporderId order_UBE1zEWlz0h8Co
+2026-12-12T18:00:30+00:00 INFO Called getOrderCreationData with params orderId 8530983649746
+2026-12-12T18:00:30+00:00 INFO Called getOrderCreationData with params orderId 8530983649746 and is1ccOrder is set to no
+2026-12-12T18:04:22+00:00 INFO Running webhook cron.
+2026-12-12T18:04:22+00:00 INFO Webhook cron execution completed.
+2026-12-12T18:09:22+00:00 INFO Running webhook cron.
+2026-12-12T18:09:22+00:00 INFO Webhook cron execution completed.
+2026-12-12T18:14:24+00:00 INFO Running webhook cron.
+2026-12-12T18:14:24+00:00 INFO Webhook cron execution completed.
+2026-12-12T18:19:26+00:00 INFO Running webhook cron.
+2026-12-12T18:19:26+00:00 INFO Webhook cron execution completed.
+2026-12-12T18:52:59+00:00 INFO Running webhook cron.
+2026-12-12T18:52:59+00:00 INFO Webhook cron execution completed.
+2026-12-12T18:52:59+00:00 INFO runOneCCAddressSync: [daily] budget=277min (until 05:00 IST)
+2026-12-12T18:52:59+00:00 INFO makeAPICall: url: woocommerce/config is success
+2026-12-12T18:52:59+00:00 INFO sync: confirmed_order_id=0, maxSeconds=16621
+2026-12-12T18:52:59+00:00 INFO makeJSONAPICall: url: woocommerce/ingest is success
+2026-12-12T18:52:59+00:00 INFO sync: config_received event sent at order_id=0
+2026-12-12T18:52:59+00:00 INFO sync: upper_order_id=8530983649746, confirmed_order_id=0
+2026-12-12T18:52:59+00:00 INFO getNextBatch: confirmed_order_id=0, orders=50
+2026-12-12T18:52:59+00:00 INFO sync: posting 50 addresses at order_id=6403033104471
+2026-12-12T18:53:00+00:00 INFO makeJSONAPICall: url: woocommerce/ingest is success
+2026-12-12T18:53:02+00:00 INFO getNextBatch: confirmed_order_id=6403033104471, orders=50
+2026-12-12T18:53:02+00:00 INFO sync: posting 50 addresses at order_id=6476640583767
+2026-12-12T18:53:02+00:00 INFO makeJSONAPICall: url: woocommerce/ingest is success
+2026-12-12T18:53:04+00:00 INFO getNextBatch: confirmed_order_id=6476640583767, orders=50
+2026-12-12T18:53:04+00:00 INFO sync: posting 50 addresses at order_id=6558412865623
+2026-12-12T18:53:04+00:00 INFO makeJSONAPICall: url: woocommerce/ingest is success
+2026-12-12T18:53:06+00:00 INFO getNextBatch: confirmed_order_id=6558412865623, orders=50
+2026-12-12T18:53:06+00:00 INFO sync: posting 50 addresses at order_id=6617871614039
+2026-12-12T18:53:06+00:00 INFO makeJSONAPICall: url: woocommerce/ingest is success
+2026-12-12T18:53:08+00:00 INFO getNextBatch: confirmed_order_id=6617871614039, orders=50
+2026-12-12T18:53:08+00:00 INFO sync: posting 50 addresses at order_id=6725523079255
+2026-12-12T18:53:08+00:00 INFO makeJSONAPICall: url: woocommerce/ingest is success
+2026-12-12T18:53:10+00:00 INFO getNextBatch: confirmed_order_id=6725523079255, orders=50
+2026-12-12T18:53:10+00:00 INFO sync: posting 50 addresses at order_id=7012833787991
+2026-12-12T18:53:10+00:00 INFO makeJSONAPICall: url: woocommerce/ingest is success
+2026-12-12T18:53:12+00:00 INFO getNextBatch: confirmed_order_id=7012833787991, orders=50
+2026-12-12T18:53:12+00:00 INFO sync: posting 50 addresses at order_id=7193234931799
+2026-12-12T18:53:12+00:00 INFO makeJSONAPICall: url: woocommerce/ingest is success
+2026-12-12T18:53:14+00:00 INFO getNextBatch: confirmed_order_id=7193234931799, orders=50
+2026-12-12T18:53:14+00:00 INFO sync: posting 50 addresses at order_id=7684928274519
+2026-12-12T18:53:14+00:00 INFO makeJSONAPICall: url: woocommerce/ingest is success
+2026-12-12T18:53:16+00:00 INFO getNextBatch: confirmed_order_id=7684928274519, orders=50
+2026-12-12T18:53:16+00:00 INFO sync: posting 50 addresses at order_id=8465500340311
+2026-12-12T18:53:16+00:00 INFO makeJSONAPICall: url: woocommerce/ingest is success
+2026-12-12T18:53:18+00:00 INFO getNextBatch: confirmed_order_id=8465500340311, orders=20
+2026-12-12T18:54:55+00:00 INFO Running webhook cron.
+2026-12-12T18:54:55+00:00 INFO Webhook cron execution completed.
+2026-12-12T19:00:56+00:00 INFO Running webhook cron.
+2026-12-12T19:00:56+00:00 INFO Webhook cron execution completed.
+2026-12-12T19:04:59+00:00 INFO Running webhook cron.
+2026-12-12T19:04:59+00:00 INFO Webhook cron execution completed.
+2026-12-12T19:11:02+00:00 INFO Running webhook cron.
+2026-12-12T19:11:02+00:00 INFO Webhook cron execution completed.
+2026-12-12T19:15:04+00:00 INFO Running webhook cron.
+2026-12-12T19:15:04+00:00 INFO Webhook cron execution completed.
+2026-12-12T23:53:54+00:00 INFO Running webhook cron.
+2026-12-12T23:53:54+00:00 INFO Webhook cron execution completed.
+2026-12-12T23:53:57+00:00 INFO Execute one_cc_plugin_sync_cron successful
+2026-12-12T23:53:58+00:00 ERROR 

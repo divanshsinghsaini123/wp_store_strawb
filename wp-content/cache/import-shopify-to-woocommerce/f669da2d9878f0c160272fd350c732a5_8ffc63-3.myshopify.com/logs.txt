@@ -1,0 +1,103 @@
+
+[2026-12-05 19:00:04] error 502 : Bad Gateway
+[2026-12-05 19:00:28] error 502 : Bad Gateway
+[2026-12-05 19:00:53] error 502 : Bad Gateway
+[2026-12-05 19:01:24] error 502 : Bad Gateway
+[2026-12-05 19:01:49] error 502 : Bad Gateway
+[2026-12-05 19:02:20] error 502 : Bad Gateway
+[2026-12-05 19:15:11] AND FOREVER: Import successfully, Shopify product ID: 7301661261911, WC product ID: 19
+[2026-12-05 19:15:12] Attract That Money Bracelet: Import successfully, Shopify product ID: 6960842866775, WC product ID: 22
+[2026-12-05 19:15:14] Attract That Money Earrings: Import successfully, Shopify product ID: 6960876126295, WC product ID: 26
+[2026-12-05 19:15:18] Bamboo Bangle: Import successfully, Shopify product ID: 7292349677655, WC product ID: 29
+[2026-12-05 19:15:20] Blingers: Import successfully, Shopify product ID: 7310354448471, WC product ID: 38
+[2026-12-05 19:15:21] Buckle Up: Import successfully, Shopify product ID: 6954894426199, WC product ID: 41
+[2026-12-05 19:15:23] Butterflies: Import successfully, Shopify product ID: 6954889674839, WC product ID: 42
+[2026-12-05 19:15:26] Caterpillar: Import successfully, Shopify product ID: 7294862983255, WC product ID: 46
+[2026-12-05 19:15:28] Caterpillar Ring: Import successfully, Shopify product ID: 7296939491415, WC product ID: 52
+[2026-12-05 19:15:30] Cherry: Import successfully, Shopify product ID: 7325805707351, WC product ID: 59
+[2026-12-05 19:15:31] Cherry Earrings: Import successfully, Shopify product ID: 7403314839639, WC product ID: 60
+[2026-12-05 19:15:32] Double The Drama: Import successfully, Shopify product ID: 7352930369623, WC product ID: 61
+[2026-12-05 19:15:34] Drippin' Gold: Import successfully, Shopify product ID: 7342674411607, WC product ID: 62
+[2026-12-05 19:15:35] Ear Candy: Import successfully, Shopify product ID: 6961130405975, WC product ID: 64
+[2026-12-05 19:15:37] Emerald Drops: Import successfully, Shopify product ID: 6981446565975, WC product ID: 65
+[2026-12-05 19:15:38] Everyday: Import successfully, Shopify product ID: 7365013012567, WC product ID: 68
+[2026-12-05 19:15:40] Fettuccine: Import successfully, Shopify product ID: 7381647261783, WC product ID: 69
+[2026-12-05 19:15:42] Forever Flower: Import successfully, Shopify product ID: 7342739980375, WC product ID: 72
+[2026-12-05 19:15:43] Golden Dots: Import successfully, Shopify product ID: 7327265521751, WC product ID: 73
+[2026-12-05 19:15:44] Golden Geometry: Import successfully, Shopify product ID: 6960878813271, WC product ID: 74
+[2026-12-05 19:15:45] Green Set: Import successfully, Shopify product ID: 7304312815703, WC product ID: 75
+[2026-12-05 19:15:47] Heart Melt: Import successfully, Shopify product ID: 7387555430487, WC product ID: 77
+[2026-12-05 19:15:48] I'm Just a Girl: Import successfully, Shopify product ID: 7292313239639, WC product ID: 82
+[2026-12-05 19:15:50] Loop: Import successfully, Shopify product ID: 7397571067991, WC product ID: 83
+[2026-12-05 19:15:51] Make A Statement: Import successfully, Shopify product ID: 7292806004823, WC product ID: 84
+[2026-12-05 19:15:52] Mermaid's Necklace: Import successfully, Shopify product ID: 7342762917975, WC product ID: 85
+[2026-12-05 19:15:53] Buckle Up: Skip because product exists, Shopify product ID: 6954894426199, WC product ID: 41
+[2026-12-05 19:15:53] Butterflies: Skip because product exists, Shopify product ID: 6954889674839, WC product ID: 42
+[2026-12-05 19:15:53] Caterpillar: Skip because product exists, Shopify product ID: 7294862983255, WC product ID: 46
+[2026-12-05 19:15:53] Caterpillar Ring: Skip because product exists, Shopify product ID: 7296939491415, WC product ID: 52
+[2026-12-05 19:15:53] Cherry: Skip because product exists, Shopify product ID: 7325805707351, WC product ID: 59
+[2026-12-05 19:15:53] Cherry Earrings: Skip because product exists, Shopify product ID: 7403314839639, WC product ID: 60
+[2026-12-05 19:15:53] Double The Drama: Skip because product exists, Shopify product ID: 7352930369623, WC product ID: 61
+[2026-12-05 19:15:53] Drippin&#8217; Gold: Skip because product exists, Shopify product ID: 7342674411607, WC product ID: 62
+[2026-12-05 19:15:53] Ear Candy: Skip because product exists, Shopify product ID: 6961130405975, WC product ID: 64
+[2026-12-05 19:15:53] Emerald Drops: Skip because product exists, Shopify product ID: 6981446565975, WC product ID: 65
+[2026-12-05 19:15:53] Everyday: Skip because product exists, Shopify product ID: 7365013012567, WC product ID: 68
+[2026-12-05 19:15:53] Fettuccine: Skip because product exists, Shopify product ID: 7381647261783, WC product ID: 69
+[2026-12-05 19:15:53] Forever Flower: Skip because product exists, Shopify product ID: 7342739980375, WC product ID: 72
+[2026-12-05 19:15:53] Golden Dots: Skip because product exists, Shopify product ID: 7327265521751, WC product ID: 73
+[2026-12-05 19:15:53] Golden Geometry: Skip because product exists, Shopify product ID: 6960878813271, WC product ID: 74
+[2026-12-05 19:15:53] Green Set: Skip because product exists, Shopify product ID: 7304312815703, WC product ID: 75
+[2026-12-05 19:15:53] Heart Melt: Skip because product exists, Shopify product ID: 7387555430487, WC product ID: 77
+[2026-12-05 19:15:53] I&#8217;m Just a Girl: Skip because product exists, Shopify product ID: 7292313239639, WC product ID: 82
+[2026-12-05 19:15:53] Loop: Skip because product exists, Shopify product ID: 7397571067991, WC product ID: 83
+[2026-12-05 19:15:53] Make A Statement: Skip because product exists, Shopify product ID: 7292806004823, WC product ID: 84
+[2026-12-05 19:15:53] Mermaid&#8217;s Necklace: Skip because product exists, Shopify product ID: 7342762917975, WC product ID: 85
+[2026-12-05 19:15:53] Mirchi: Skip because product exists, Shopify product ID: 7358840799319, WC product ID: 86
+[2026-12-05 19:15:54] Mirchi: Import successfully, Shopify product ID: 7358840799319, WC product ID: 86
+[2026-12-05 19:15:54] My Heart: Skip because product exists, Shopify product ID: 7296028868695, WC product ID: 88
+[2026-12-05 19:15:55] My Heart: Import successfully, Shopify product ID: 7296028868695, WC product ID: 88
+[2026-12-05 19:15:55] Ocean Drop: Skip because product exists, Shopify product ID: 6979960864855, WC product ID: 89
+[2026-12-05 19:15:55] Ocean Drop: Import successfully, Shopify product ID: 6979960864855, WC product ID: 89
+[2026-12-05 19:15:55] Oh! So Cute: Skip because product exists, Shopify product ID: 7295400050775, WC product ID: 90
+[2026-12-05 19:15:56] Oh! So Cute: Import successfully, Shopify product ID: 7295400050775, WC product ID: 90
+[2026-12-05 19:15:56] Old Money Rings: Skip because product exists, Shopify product ID: 7333058543703, WC product ID: 91
+[2026-12-05 19:15:57] Pearl Clasp: Import successfully, Shopify product ID: 6981253136471, WC product ID: 95
+[2026-12-05 19:15:59] Pearl Dots: Import successfully, Shopify product ID: 7302584762455, WC product ID: 102
+[2026-12-05 19:16:00] Old Money Rings: Import successfully, Shopify product ID: 7333058543703, WC product ID: 91
+[2026-12-05 19:16:00] Pearl Clasp: Skip because product exists, Shopify product ID: 6981253136471, WC product ID: 95
+[2026-12-05 19:16:00] Pearl Dots: Skip because product exists, Shopify product ID: 7302584762455, WC product ID: 102
+[2026-12-05 19:16:00] Pearly: Skip because product exists, Shopify product ID: 7297675690071, WC product ID: 109
+[2026-12-05 19:16:00] Pearly: Import successfully, Shopify product ID: 7297675690071, WC product ID: 109
+[2026-12-05 19:16:00] Pencil: Skip because product exists, Shopify product ID: 7496659697751, WC product ID: 110
+[2026-12-05 19:16:01] Pencil: Import successfully, Shopify product ID: 7496659697751, WC product ID: 110
+[2026-12-05 19:16:01] Queen&#8217;s chain: Skip because product exists, Shopify product ID: 6981812486231, WC product ID: 111
+[2026-12-05 19:16:02] Queen's chain: Import successfully, Shopify product ID: 6981812486231, WC product ID: 111
+[2026-12-05 19:16:02] Queen&#8217;s Reign: Skip because product exists, Shopify product ID: 6960876912727, WC product ID: 112
+[2026-12-05 19:16:03] Queen's Reign: Import successfully, Shopify product ID: 6960876912727, WC product ID: 112
+[2026-12-05 19:16:03] S Ring: Skip because product exists, Shopify product ID: 7297681588311, WC product ID: 113
+[2026-12-05 19:16:03] S Ring: Import successfully, Shopify product ID: 7297681588311, WC product ID: 113
+[2026-12-05 19:16:03] Sakura: Skip because product exists, Shopify product ID: 7374647165015, WC product ID: 114
+[2026-12-05 19:16:04] Sakura: Import successfully, Shopify product ID: 7374647165015, WC product ID: 114
+[2026-12-05 19:16:04] Sea Twins: Skip because product exists, Shopify product ID: 7333094064215, WC product ID: 115
+[2026-12-05 19:16:05] Sea Twins: Import successfully, Shopify product ID: 7333094064215, WC product ID: 115
+[2026-12-05 19:16:05] Shape Shifter: Skip because product exists, Shopify product ID: 7415992254551, WC product ID: 117
+[2026-12-05 19:16:06] Shape Shifter: Import successfully, Shopify product ID: 7415992254551, WC product ID: 117
+[2026-12-05 19:16:06] Starry Love: Skip because product exists, Shopify product ID: 7338649878615, WC product ID: 118
+[2026-12-05 19:16:07] Starry Love: Import successfully, Shopify product ID: 7338649878615, WC product ID: 118
+[2026-12-05 19:16:07] Swirly: Skip because product exists, Shopify product ID: 7294191468631, WC product ID: 121
+[2026-12-05 19:16:07] Swirly: Import successfully, Shopify product ID: 7294191468631, WC product ID: 121
+[2026-12-05 19:16:09] Teardrop Necklace: Import successfully, Shopify product ID: 6981814550615, WC product ID: 123
+[2026-12-05 19:16:09] Teardrop Necklace: Import successfully, Shopify product ID: 6981814550615, WC product ID: 124
+[2026-12-05 19:16:09] The Guardian: Skip because product exists, Shopify product ID: 6961130602583, WC product ID: 126
+[2026-12-05 19:16:10] The Guardian: Import successfully, Shopify product ID: 6961130602583, WC product ID: 126
+[2026-12-05 19:16:10] Thunderstruck: Skip because product exists, Shopify product ID: 6961132666967, WC product ID: 127
+[2026-12-05 19:16:10] Thunderstruck: Import successfully, Shopify product ID: 6961132666967, WC product ID: 127
+[2026-12-05 19:16:10] VeChain: Skip because product exists, Shopify product ID: 7292884811863, WC product ID: 128
+[2026-12-05 19:16:11] Void: Import successfully, Shopify product ID: 7402644799575, WC product ID: 129
+[2026-12-05 19:16:13] White Set: Import successfully, Shopify product ID: 7304309178455, WC product ID: 137
+[2026-12-05 19:16:13] VeChain: Import successfully, Shopify product ID: 7292884811863, WC product ID: 128
+[2026-12-05 19:16:13] Void: Skip because product exists, Shopify product ID: 7402644799575, WC product ID: 129
+[2026-12-05 19:16:13] White Set: Skip because product exists, Shopify product ID: 7304309178455, WC product ID: 137
+[2026-12-05 19:16:13] Worly: Skip because product exists, Shopify product ID: 7374631469143, WC product ID: 142
+[2026-12-05 19:16:14] Worly: Import successfully, Shopify product ID: 7374631469143, WC product ID: 142
+[2026-12-05 19:16:47] Import product categories successfully.
